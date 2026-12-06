@@ -72,9 +72,3 @@ The site is a static frontend and does not require dependencies or a build step.
 2. Choose a province card to jump to its dishes, or use **The food** to open the full dish browser.
 3. Select a province filter or enter a dish, province, or ingredient in the search field. Search and province filters work together; choose **All provinces** and clear the search to see every dish.
 4. Select **Read the story** for a longer description, then **Ingredients & recipe** to reveal the ingredient checklist and procedure.
-
-## Editing content
-
-Update province cards, dish descriptions, ingredients, and procedures in `src/index.html`. Adjust colors, typography, and responsive layouts in `src/style.css`, and filtering or story interactions in `src/script.js`. Place new photos in `assets/` and use relative paths from the HTML file.
-
-When adding or removing dishes, also update the displayed dish counts in the markup, the default result message in `src/script.js`, and the table above.
